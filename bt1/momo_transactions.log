@@ -1,0 +1,14 @@
+2026-06-11 07:22:09,324 - INFO - Deposit successful: +150000 VND. Current Balance: 150000
+2026-06-11 07:38:55,803 - ERROR - InvalidAmountError: Attempted to process -5 VND.
+2026-06-11 07:39:03,268 - ERROR - InsufficientBalanceError: Attempted to transfer 150000 VND with balance 0 VND.
+2026-06-11 07:39:06,726 - ERROR - InvalidAmountError: Attempted to process 0 VND.
+2026-06-11 07:39:24,411 - INFO - Deposit successful: +150000 VND. Current Balance: 150000
+2026-06-11 07:39:35,027 - ERROR - InsufficientBalanceError: Attempted to transfer 50000 VND with balance 0 VND.
+2026-06-11 07:41:17,349 - INFO - Deposit successful: +150000 VND. Current Balance: 150000
+2026-06-11 07:41:23,809 - INFO - Transfer successful: -50000 VND to 0917566218. Current Balance: 100000
+2026-06-11 07:46:19,944 - ERROR - InvalidAmountError: Attempted to process -50 VND.
+2026-06-11 07:46:21,504 - ERROR - ValueError: Invalid numeric input for deposit.
+2026-06-11 07:46:21,808 - ERROR - ValueError: Invalid numeric input for deposit.
+2026-06-11 07:46:25,008 - INFO - Deposit successful: +150000 VND. Current Balance: 150000
+2026-06-11 07:46:39,478 - ERROR - InvalidAmountError: Attempted to process -5 VND.
+2026-06-11 07:46:42,523 - INFO - Transfer successful: -50000 VND to 0917566218. Current Balance: 100000
